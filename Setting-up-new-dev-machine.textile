@@ -1,0 +1,19 @@
+h3. Clone code and setup virtualenv
+
+```
+git clone https://github.com/data2sense/data2sense.git
+virtualenv ~/Software/virtualenvs/data2sense
+source ~/Software/virtualenvs/data2sense/bin/activate
+pip install -r requirements.txt
+```
+
+
+h3. setup database
+
+```
+Start postgres
+Login to default postgres shell (psql)
+create role data2sense with CREATEDB CREATEROLE CREATEUSER LOGIN PASSWORD '**********';
+create database data2sense owner data2sense
+psql -h localhost --username data2sense --password --dbname data2sense < ~/Dropbox/db_dumps/data2sense.macbook15.20160409.10.15.sql
+```
