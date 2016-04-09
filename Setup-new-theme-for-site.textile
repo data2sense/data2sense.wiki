@@ -12,6 +12,7 @@ mkdir css img
 ```
 
 h3. copy relevant static/templates files from mezanine/core
+
 ```
 # base.html
 # this sets up the overall structure of each page
