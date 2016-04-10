@@ -17,12 +17,14 @@ h3. copy relevant static/templates files from mezanine/core
 # base.html
 # this sets up the overall structure of each page
 cp /Users/gramasamy/Software/virtualenvs/data2sense/lib/python2.7/site-packages/mezzanine/core/templates/base.html ~/Software/apps/data2sense/theme01/templates/
-
 cp /Users/gramasamy/Software/virtualenvs/data2sense/lib/python2.7/site-packages/mezzanine/core/templates/index.html ~/Software/apps/data2sense/theme01/templates/
+cp /Users/gramasamy/Software/virtualenvs/data2sense/lib/python2.7/site-packages/mezzanine/core/templates/includes/footer_scripts.html ~/Software/apps/data2sense/theme01/templates/includes/
 
- cp /Users/gramasamy/Software/virtualenvs/data2sense/lib/python2.7/site-packages/mezzanine/core/templates/includes/footer_scripts.html ~/Software/apps/data2sense/theme01/templates/includes/
+For Footer/dropdown menus:
+cp /Users/gramasamy/Software/virtualenvs/data2sense/lib/python2.7/site-packages/mezzanine/pages/templates/pages/menus/footer.html ~/Software/apps/data2sense/theme01/templates/pages/menus/
+cp /Users/gramasamy/Software/virtualenvs/data2sense/lib/python2.7/site-packages/mezzanine/pages/templates/pages/menus/dropdown.html ~/Software/apps/data2sense/theme01/templates/pages/menus/
 
-add theme01 to INSTALLED_APPS
+-- add theme01 to INSTALLED_APPS
 
 Now base.html and index.html can be edited to customize the page
 ```
